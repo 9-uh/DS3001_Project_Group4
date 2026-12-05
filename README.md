@@ -1,14 +1,16 @@
 # DS 3001 Semester Project
 
-Fork this repository once for your team and use the fork as the single record of your semester project.
+## Project Information
 
-## Project information
+- **Project title:** Predicting NYC Airbnb Nightly Rates from Historical Pricing Windows
+- **Team members:** Nina Breen, Marin Marcillac, Claire McGinn, Roney Nguyen
+- **Repository URL:** https://github.com/9-uh/DS3001_Project_Group4
 
-- **Project title:** [Replace with your project title]
-- **Team members:** [Replace with names]
-- **Repository URL:** [Replace with the URL of your team's fork]
+## Project Overview
 
-## Repository structure
+This project evaluates whether historical monthly pricing windows (1-, 3-, and 6-month averages) combined with static property features can accurately predict next-month listed nightly rates (`rate_avg`) for New York City Airbnb listings. We compare Ordinary Linear Regression, LASSO, k-Nearest Neighbors (kNN), and Random Forest regression against a Historical Average Baseline using time-based cross-validation (February–June 2026) and a July 2026 holdout test set.
+
+## Repository Structure
 
 ```text
 .
@@ -16,29 +18,20 @@ Fork this repository once for your team and use the fork as the single record of
 ├── notebook.ipynb
 ├── final_report.docx
 └── data/
-    └── README.md
+    ├── README.md
+    ├── listing_data.csv
+    └── past_calendar_rates.csv
 ```
 
-- `notebook.ipynb` is the primary notebook. It runs from beginning to end
-  and reproduce the results reported in `final_report.docx`.
-- `final_report.docx` is the required report template. Complete it without
-  changing the filename.
-- `data/` contains the data needed to reproduce the analysis or instructions
-  for obtaining data that cannot be included in the repository.
+- **notebook.ipynb** is the primary notebook. It runs end-to-end using relative paths and reproduces all exploratory summaries, models, tables, and figures reported in final_report.docx.
 
-## Getting started
+- **final_report.docx** contains the completed semester project final report.
 
-1. Fork this repository and clone your team's fork.
-2. Replace the project-information placeholders above and in `notebook.ipynb`.
-3. Add your data or complete access instructions in `data/README.md`.
-4. Develop the complete analysis in `notebook.ipynb` using regular,
-   descriptive Git commits.
-5. Complete `final_report.docx` from the included template and keep it in the
-   repository.
+- **data/** contains the raw CSV datasets and provenance/reproducibility documentation in data/README.md.
 
-## Before submission
+## Reproducing the Analysis
+Clone this repository.
 
-- Restart the notebook kernel and run every cell from beginning to end.
-- Confirm that the report links to the repository, `notebook.ipynb`, and the
-  data or stable data-access instructions.
-- Confirm that all required project files are committed and pushed.
+Ensure Python 3.10+ is installed with pandas, numpy, matplotlib, seaborn, and scikit-learn.
+
+Open notebook.ipynb, restart the kernel, and run all cells from beginning to end.
